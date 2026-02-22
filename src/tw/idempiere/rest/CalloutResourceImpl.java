@@ -27,7 +27,6 @@ import org.compiere.util.Env;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
-import com.trekglobal.idempiere.rest.api.json.IGridTabSerializer;
 import com.trekglobal.idempiere.rest.api.json.TypeConverterUtils;
 
 /**
